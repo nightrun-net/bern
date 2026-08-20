@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BernTechnology | Premium Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body lang="de">
+
+    <!-- Smooth Animated Background for all devices -->
+    <div class="animated-background"></div>
+
+    <!-- Header -->
+    <header class="navbar">
+        <!-- Logo (Clickable via JS to smoothly go to top) -->
+        <a href="#" class="logo" id="logo-link">
+            <h2>Bern<span class="logo-color">Technology</span></h2>
+        </a>
+        
+        <div class="header-right">
+            <ul class="nav-links">
+                <li><a href="#about"><span class="lang-de">Über Uns</span><span class="lang-en">About Us</span></a></li>
+                <li><a href="#services"><span class="lang-de">Expertise</span><span class="lang-en">Expertise</span></a></li>
+                <li><a href="#ai"><span class="lang-de">KI & AI</span><span class="lang-en">AI Integration</span></a></li>
+                <li><a href="#cybersecurity"><span class="lang-de">Sicherheit</span><span class="lang-en">Security</span></a></li>
+            </ul>
+
+            <div class="header-actions">
+                <!-- Desktop Language Button -->
+                <button class="lang-toggle-btn desktop-lang-btn"><i class="fas fa-globe"></i> <span class="lang-de">DE</span><span class="lang-en">EN</span></button>
+                <!-- Mobile Menu Icon -->
+                <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Language Modal -->
+    <div class="modal-overlay" id="lang-modal">
+        <div class="modal-box glass-box">
+            <div class="close-btn" id="close-lang"><i class="fas fa-times"></i></div>
+            <h3 class="gradient-title-sm"><span class="lang-de">Sprache wählen</span><span class="lang-en">Select Language</span></h3>
+            <div class="lang-options">
+                <button class="lang-option active" data-lang="de">🇩🇪 Deutsch</button>
+                <button class="lang-option" data-lang="en">🇬🇧 English</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Modal -->
+    <div class="modal-overlay" id="nav-modal">
+        <div class="close-btn" id="close-modal"><i class="fas fa-times"></i></div>
+        <ul class="modal-links">
+            <li><a href="#about" class="modal-link"><span class="lang-de">Über Uns</span><span class="lang-en">About Us</span></a></li>
+            <li><a href="#services" class="modal-link"><span class="lang-de">Expertise</span><span class="lang-en">Expertise</span></a></li>
+            <li><a href="#stats" class="modal-link"><span class="lang-de">Erfolge</span><span class="lang-en">Success</span></a></li>
+            <li><a href="#ai" class="modal-link"><span class="lang-de">KI & AI</span><span class="lang-en">AI Integration</span></a></li>
+            <li><a href="#cybersecurity" class="modal-link"><span class="lang-de">Sicherheit</span><span class="lang-en">Security</span></a></li>
+        </ul>
+        <!-- Mobile Language Button (Inside 3 lines menu) -->
+        <div class="mobile-lang-container">
+            <button class="lang-toggle-btn mobile-lang-btn"><i class="fas fa-globe"></i> <span class="lang-de">Sprache ändern (DE)</span><span class="lang-en">Change Language (EN)</span></button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero section-bg-1">
+        <div class="hero-content">
+            <div class="badge fade-up"><span class="lang-de">Grenzenlose Möglichkeiten</span><span class="lang-en">Limitless Possibilities</span></div>
+            <h1 class="gradient-title fade-up delay-1">
+                <span class="lang-de">Alles, was Sie sich vorstellen können, bauen wir.</span>
+                <span class="lang-en">Whatever you can imagine, we build it.</span>
+            </h1>
+            <p class="fade-up delay-2">
+                <span class="lang-de">Von einfachen Webseiten bis hin zu den komplexesten Software- und KI-Systemen der Welt. Wir beherrschen jede Technologie und machen Ihre kühnsten Träume zur digitalen Realität. Es gibt kein Limit für das, was wir für Sie erschaffen können.</span>
+                <span class="lang-en">From simple websites to the most complex software and AI systems in the world. We master every technology and turn your wildest dreams into digital reality. There is no limit to what we can create for you.</span>
+            </p>
+            <div class="hero-buttons fade-up delay-3">
+                <a href="https://wa.me/41779983185" target="_blank" class="btn gradient-btn whatsapp-hero-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span class="lang-de">Lassen Sie uns starten</span>
+                    <span class="lang-en">Let's Get Started</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual fade-in delay-4">
+            <div class="rocket-portal">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <!-- Beautiful Development Icon -->
+                <i class="fas fa-code rocket-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Section 1: About / Value -->
+    <section id="about" class="section section-bg-2">
+        <div class="container text-center">
+            <h2 class="gradient-title section-title fade-up">
+                <span class="lang-de">Wir entwickeln einfach alles.</span>
+                <span class="lang-en">We simply develop everything.</span>
+            </h2>
+            <p class="section-desc fade-up delay-1">
+                <span class="lang-de">Egal ob Mobile Apps, Desktop-Programme, komplexe Datenbank-Systeme oder 3D-Spielewelten. BernTechnology ist Ihr einziger Ansprechpartner für jede technologische Herausforderung. Sie geben uns die Idee, wir liefern das perfekte, fehlerfreie Produkt.</span>
+                <span class="lang-en">Whether it's mobile apps, desktop programs, complex database systems, or 3D game worlds. BernTechnology is your sole partner for any technological challenge. You give us the idea, we deliver the perfect, flawless product.</span>
+            </p>
+            <div class="value-grid fade-up delay-2">
+                <div class="value-box glass-box hover-3d">
+                    <i class="fas fa-magic"></i>
+                    <h3><span class="lang-de">Jede Idee</span><span class="lang-en">Any Idea</span></h3>
+                    <p><span class="lang-de">Wir können jedes Konzept programmieren.</span><span class="lang-en">We can program any concept.</span></p>
+                </div>
+                <div class="value-box glass-box hover-3d">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3><span class="lang-de">Jede Plattform</span><span class="lang-en">Any Platform</span></h3>
+                    <p><span class="lang-de">Web, iOS, Android, Windows & Mac.</span><span class="lang-en">Web, iOS, Android, Windows & Mac.</span></p>
+                </div>
+                <div class="value-box glass-box hover-3d">
+                    <i class="fas fa-infinity"></i>
+                    <h3><span class="lang-de">Keine Grenzen</span><span class="lang-en">No Limits</span></h3>
+                    <p><span class="lang-de">Unsere Technologie wächst mit Ihnen.</span><span class="lang-en">Our technology grows with you.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Section 2: Cards (Expertise) -->
+    <section id="services" class="section section-bg-3">
+        <div class="container">
+            <h2 class="gradient-title section-title text-center fade-up">
+                <span class="lang-de">Unsere Expertise</span>
+                <span class="lang-en">Our Expertise</span>
+            </h2>
+            <div class="cards-grid">
+                
+                <div class="tech-card animated-border hover-3d fade-up">
+                    <i class="fas fa-globe card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3><span class="lang-de">Web Applikationen</span><span class="lang-en">Web Applications</span></h3>
+                    <p><span class="lang-de">Skalierbare und reaktionsschnelle Plattformen.</span><span class="lang-en">Scalable and responsive platforms.</span></p>
+                </div>
+
+                <div class="tech-card animated-border hover-3d fade-up delay-1">
+                    <i class="fas fa-mobile-screen card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3><span class="lang-de">Mobile Apps</span><span class="lang-en">Mobile Apps</span></h3>
+                    <p><span class="lang-de">Premium iOS & Android Anwendungen.</span><span class="lang-en">Premium iOS & Android applications.</span></p>
+                </div>
+
+                <div class="tech-card animated-border hover-3d fade-up delay-2">
+                    <i class="fas fa-desktop card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3><span class="lang-de">Desktop Software</span><span class="lang-en">Desktop Software</span></h3>
+                    <p><span class="lang-de">Native Tools für Windows, Mac und Linux.</span><span class="lang-en">Native tools for Windows, Mac, and Linux.</span></p>
+                </div>
+
+                <div class="tech-card hover-3d fade-up">
+                    <i class="fas fa-network-wired card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-server"></i></div>
+                    <h3><span class="lang-de">Komplexe Systeme</span><span class="lang-en">Complex Systems</span></h3>
+                    <p><span class="lang-de">Architektur von großen Netzwerken und ERPs.</span><span class="lang-en">Architecture of large networks and ERPs.</span></p>
+                </div>
+
+                <div class="tech-card hover-3d fade-up delay-1">
+                    <i class="fab fa-unity card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-cubes"></i></div>
+                    <h3><span class="lang-de">Unity & 3D</span><span class="lang-en">Unity & 3D</span></h3>
+                    <p><span class="lang-de">Interaktive 3D-Erlebnisse und Simulationen.</span><span class="lang-en">Interactive 3D experiences and simulations.</span></p>
+                </div>
+
+                <div class="tech-card hover-3d fade-up delay-2">
+                    <i class="fas fa-gamepad card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-headset"></i></div>
+                    <h3><span class="lang-de">Game Development</span><span class="lang-en">Game Development</span></h3>
+                    <p><span class="lang-de">Von der Skizze bis zur virtuellen Welt.</span><span class="lang-en">From sketch to virtual world.</span></p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Section 3: RESTORED Stats (+120 Projects) -->
+    <section id="stats" class="section section-bg-2">
+        <div class="container text-center">
+            <h2 class="gradient-title section-title fade-up">
+                <span class="lang-de">Unsere Meilensteine</span>
+                <span class="lang-en">Our Milestones</span>
+            </h2>
+            <p class="section-desc fade-up delay-1">
+                <span class="lang-de">Wir haben Erfahrung auf höchstem Niveau und arbeiten weltweit mit erfolgreichen Unternehmen zusammen.</span>
+                <span class="lang-en">We have top-tier experience and work with successful companies worldwide.</span>
+            </p>
+            <div class="stats-container">
+                <div class="stat-item fade-up">
+                    <h3 class="gradient-text">+120</h3>
+                    <p><span class="lang-de">Projekte</span><span class="lang-en">Projects</span></p>
+                </div>
+                <div class="stat-item fade-up delay-1">
+                    <h3 class="gradient-text">24/7</h3>
+                    <p><span class="lang-de">Support</span><span class="lang-en">Support</span></p>
+                </div>
+                <div class="stat-item fade-up delay-2">
+                    <h3 class="gradient-text">50+</h3>
+                    <p><span class="lang-de">Partner Firmen</span><span class="lang-en">Partner Companies</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Section 4: AI (Artificial Intelligence) - NOW AS CARDS -->
+    <section id="ai" class="section section-bg-1">
+        <div class="container text-center">
+            <h2 class="gradient-title section-title fade-up">
+                <span class="lang-de">KI & Artificial Intelligence</span>
+                <span class="lang-en">AI & Artificial Intelligence</span>
+            </h2>
+            <p class="section-desc fade-up delay-1">
+                <span class="lang-de">Die Zukunft ist intelligent. Wir integrieren fortschrittlichste Künstliche Intelligenz direkt in den Kern Ihrer Systeme, um Prozesse zu automatisieren und Daten zu analysieren.</span>
+                <span class="lang-en">The future is intelligent. We integrate the most advanced Artificial Intelligence directly into the core of your systems to automate processes and analyze data.</span>
+            </p>
+            
+            <div class="cards-grid fade-up delay-2">
+                <div class="tech-card animated-border hover-3d">
+                    <i class="fas fa-brain card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3><span class="lang-de">Machine Learning</span><span class="lang-en">Machine Learning</span></h3>
+                    <p><span class="lang-de">Modelle, die aus Ihren Daten lernen und sich stetig verbessern.</span><span class="lang-en">Models that learn from your data and constantly improve.</span></p>
+                </div>
+                <div class="tech-card animated-border hover-3d">
+                    <i class="fas fa-robot card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-microchip"></i></div>
+                    <h3><span class="lang-de">Smart Bots</span><span class="lang-en">Smart Bots</span></h3>
+                    <p><span class="lang-de">Automatisierung Ihrer Arbeitsabläufe durch intelligente Bots.</span><span class="lang-en">Automation of your workflows through intelligent bots.</span></p>
+                </div>
+                <div class="tech-card animated-border hover-3d">
+                    <i class="fas fa-chart-line card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3><span class="lang-de">Data Analytics</span><span class="lang-en">Data Analytics</span></h3>
+                    <p><span class="lang-de">Tiefgreifende Datenanalyse für bessere Geschäftsentscheidungen.</span><span class="lang-en">Deep data analysis for better business decisions.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Section 5: Cyber Security - NOW AS CARDS -->
+    <section id="cybersecurity" class="section section-bg-2">
+        <div class="container text-center">
+            <h2 class="gradient-title section-title fade-up">
+                <span class="lang-de">Ultimativer Cyber-Schutz</span>
+                <span class="lang-en">Ultimate Cyber Protection</span>
+            </h2>
+            <p class="section-desc fade-up delay-1">
+                <span class="lang-de">Wir bauen militärisch gesicherte Systeme, die Hacker-Angriffe abwehren und Ihre Infrastruktur vor allen Bedrohungen schützen.</span>
+                <span class="lang-en">We build military-grade secure systems that repel hacker attacks and protect your infrastructure from all threats.</span>
+            </p>
+            
+            <div class="cards-grid fade-up delay-2">
+                <div class="tech-card hover-3d">
+                    <i class="fas fa-shield-virus card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3><span class="lang-de">Malware Protection</span><span class="lang-en">Malware Protection</span></h3>
+                    <p><span class="lang-de">Aktiver Schutz vor DDoS-Angriffen und schädlicher Software.</span><span class="lang-en">Active protection against DDoS attacks and malicious software.</span></p>
+                </div>
+                <div class="tech-card hover-3d">
+                    <i class="fas fa-user-secret card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-eye"></i></div>
+                    <h3><span class="lang-de">24/7 Monitoring</span><span class="lang-en">24/7 Monitoring</span></h3>
+                    <p><span class="lang-de">Kontinuierliche Überwachung Ihrer Systeme auf Schwachstellen.</span><span class="lang-en">Continuous monitoring of your systems for vulnerabilities.</span></p>
+                </div>
+                <div class="tech-card hover-3d">
+                    <i class="fas fa-lock card-bg-icon"></i>
+                    <div class="card-icon"><i class="fas fa-key"></i></div>
+                    <h3><span class="lang-de">End-to-End Encryption</span><span class="lang-en">End-to-End Encryption</span></h3>
+                    <p><span class="lang-de">Sichere Verschlüsselung aller sensiblen Datenströme.</span><span class="lang-en">Secure encryption of all sensitive data streams.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Super Minimal Footer with only WhatsApp -->
+    <footer>
+        <div class="footer-content">
+            <h2 class="gradient-text">BernTechnology</h2>
+            <a href="https://wa.me/41779983185" target="_blank" class="footer-whatsapp pulse-anim">
+                <i class="fab fa-whatsapp"></i> <span class="lang-de">Kontaktieren Sie uns</span><span class="lang-en">Contact Us</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
